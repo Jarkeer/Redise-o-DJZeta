@@ -10,6 +10,7 @@ public class Barra : MonoBehaviour
 {
     public int totalEventos = 8;
     public Image barra;
+    public SistemaIntentos sistemaIntentos;
     public float maxInfectados = 10f; // Ahora configurable desde el inspector
     public TextMeshProUGUI textobarra;
 
@@ -94,20 +95,23 @@ public class Barra : MonoBehaviour
         {
             int idx = eventosDisparados - 1;
             // Instanciar el prefab de humano en la posición del objeto destruido
-            if (prefabsAInstanciar.Count > idx && objetosADestruir.Count > idx)
+            if (prefabsAInstanciar.Count > idx && objetosADestruir.Count > idx && objetosADestruir[idx] != null)
             {
                 GameObject prefabHumano = prefabsAInstanciar[idx];
                 Vector3 pos = objetosADestruir[idx].transform.position;
                 Quaternion rot = objetosADestruir[idx].transform.rotation;
-                // Destruir el objeto actual si existe
-                if (objetosADestruir[idx] != null)
-                    Destroy(objetosADestruir[idx]);
+                // Destruir el objeto actual
+                Destroy(objetosADestruir[idx]);
                 // Instanciar el humano
                 Instantiate(prefabHumano, pos, rot);
             }
             eventosDisparados--;
         }
         // --- FIN NUEVO ---
+
+        // Registrar fallo en las "X" de intentos
+        if (sistemaIntentos != null)
+            sistemaIntentos.RegistrarFallo();
     }
 
     public void PermitirDerrota()

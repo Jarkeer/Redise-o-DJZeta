@@ -28,6 +28,7 @@ public class Generadorr : MonoBehaviour
     public float minComienzoTiempo = 0.2f; // Tiempo mínimo entre spawns
     public float beatSensitivityIncreaseRate = 0.01f; // Cuánto aumenta la sensibilidad por segundo
     public float maxBeatSensitivity = 2.0f; // Sensibilidad máxima
+    public SistemaIntentos sistemaIntentos;
 
     public bool musicaPausadaPorMenu = false; // Indica si la música está pausada por el menú
 
@@ -69,6 +70,7 @@ public class Generadorr : MonoBehaviour
 
         if (barraProgreso != null)
             barraProgreso.RestarProgreso(infectados);
+       
 
         UpdateScoreText(); // Actualiza texto en pantalla
 

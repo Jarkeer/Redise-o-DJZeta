@@ -27,7 +27,7 @@ public class FlechaIzq : MonoBehaviour
         adentro = (contador == 2);
 
         KeyCode tecla = GameManager.Instance != null ? GameManager.Instance.teclaIzq : KeyCode.A;
-        if (Input.GetKeyDown(tecla))
+        if (Input.GetKeyDown(KeyCode.LeftArrow) || Input.GetKeyDown(tecla))
         {
             if (adentro || contador == 1)
             {
