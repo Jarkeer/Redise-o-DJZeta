@@ -1,0 +1,1117 @@
+fileFormatVersion: 2
+guid: 73b408243cf39cf46a53ef5ff9b5d042
+TextureImporter:
+  internalIDToNameTable: []
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 3
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 3
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_0
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 644
+        width: 50
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3bf3f2a653214f74fbd26a3f7fbfe712
+      internalID: -1571908170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_1
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 644
+        width: 49
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cd140eab108c1fa429788af912907bbb
+      internalID: 1053402174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_2
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 645
+        width: 48
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f87c5ac74fc994248911f1156fb1ddc2
+      internalID: -194132799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_3
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 644
+        width: 47
+        height: 69
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b403f10d5ded06429d28a86d602dba7
+      internalID: 2030882802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_4
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 644
+        width: 47
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dc81766a173857c4ea7929e0fad95d4e
+      internalID: -1240492623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_5
+      rect:
+        serializedVersion: 2
+        x: 13
+        y: 564
+        width: 47
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5730c898284e93a4fb0a4e31e2e20cb4
+      internalID: 41451366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_6
+      rect:
+        serializedVersion: 2
+        x: 82
+        y: 564
+        width: 47
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e2c20313e73e5164ca3a6dc0a47a229e
+      internalID: -1668763618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_7
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 564
+        width: 47
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 19240620ca0b0d341826a480276c6d57
+      internalID: 1833016574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_8
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 564
+        width: 46
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5bc7a087f82ca24a982b235dbe91f16
+      internalID: -2080820484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_9
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 565
+        width: 47
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8fec21614d66624469d9d117388212c0
+      internalID: 630702657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_10
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 484
+        width: 48
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4c424524d32ae9546a1cae950eb0e0df
+      internalID: 581334423
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_11
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 485
+        width: 50
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6be712d81a6f28a4dabb3880fe51f7ad
+      internalID: 979171017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_12
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 485
+        width: 50
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: acf2de1d91742b14da91b79caf856675
+      internalID: 1346412016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_13
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 487
+        width: 52
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bb2720141b90f1f45b2deaa1342c0a84
+      internalID: 1022281124
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_14
+      rect:
+        serializedVersion: 2
+        x: 282
+        y: 489
+        width: 53
+        height: 58
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7041545e7d1e7ca46aa34277f9e6af90
+      internalID: -425102739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_15
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 408
+        width: 54
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7d66d95b50a53c4ea93f3e179333db3
+      internalID: 1497767976
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_16
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 407
+        width: 56
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8fbc8febde731a4f9bde2bf9dda0534
+      internalID: 372689645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_17
+      rect:
+        serializedVersion: 2
+        x: 143
+        y: 405
+        width: 53
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 06e9ced70143ced45a10cd788710c13f
+      internalID: 1730492265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_18
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 403
+        width: 51
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9aaf7e0435cad4f45bb33f9e7c8fcda5
+      internalID: -1751493960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_19
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 404
+        width: 48
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5fa26a4f07e7834db5622c04770bad6
+      internalID: -1163731072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_20
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 323
+        width: 46
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c8a92531c7024104f8733d0419778760
+      internalID: 1672595378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_21
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 324
+        width: 46
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1cf60c1e014a857458ca9cd451af8656
+      internalID: -1102933095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_22
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 324
+        width: 46
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0f78c40c81ae9524fb28b50029969949
+      internalID: 601390425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_23
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 324
+        width: 46
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 55b360af75e25a24981b45cd096b4f57
+      internalID: -1011329397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_24
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 324
+        width: 46
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0cf38aac2455e034a9930a2e7248e0b2
+      internalID: -1347330265
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_25
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 243
+        width: 46
+        height: 68
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d2542ef6fc4a7974bbbeecd76b7120ec
+      internalID: -1336748985
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_26
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 243
+        width: 47
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c30746da9851a9b4199d596ee16a60e2
+      internalID: 359445390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_27
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 243
+        width: 48
+        height: 66
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 176e4586d67f6e247a7181fbc1e302cb
+      internalID: -618254633
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_28
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 243
+        width: 48
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 79bd9ffe8fe6be14f898a7e9039e4606
+      internalID: 1764083048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_29
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 243
+        width: 48
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1d5d09641abd1f342a8e3f15ce6ad735
+      internalID: 86287034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_30
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 163
+        width: 49
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 069ce4fbd0f234c499ebad16d06880a4
+      internalID: -167192099
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_31
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 163
+        width: 51
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 82e6ecfbff740d040b5f800713e2686c
+      internalID: 1061381838
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_32
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 163
+        width: 53
+        height: 62
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 94fc0602f687497468904ad0fb1866cc
+      internalID: -1052642117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_33
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 163
+        width: 53
+        height: 61
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7ab41c4074309c419ddd5da2cc34587
+      internalID: 738237185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_34
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 164
+        width: 54
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a91ad45c4ee2894aad749c506f2df81
+      internalID: 1679811707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_35
+      rect:
+        serializedVersion: 2
+        x: 4
+        y: 84
+        width: 52
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 819b2f3e447fd7d4380e90e7b16c7d1d
+      internalID: 1138794520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_36
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 82
+        width: 57
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64e1dab6b4c5811488782d7de3d14541
+      internalID: -1871540021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_37
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 82
+        width: 52
+        height: 67
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc123102f6959c14cbf13d0da1a2da93
+      internalID: 914948917
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_38
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 82
+        width: 51
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9dd0d19def621d746be4ab9ea71e28ed
+      internalID: 1338933647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_39
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 83
+        width: 54
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c3e040b4e785674f94dfad7b655cb17
+      internalID: 1030228073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_40
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 0
+        width: 56
+        height: 75
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 56839a4e63b42d54db12f2748f3a57e5
+      internalID: 149608294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_41
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 0
+        width: 57
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8b4215c76cc01644b9b3356ab054be9f
+      internalID: -1133043342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_42
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 0
+        width: 56
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 4b7568fdd4e1a3944811bf8ad1abcebe
+      internalID: 1175136896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_43
+      rect:
+        serializedVersion: 2
+        x: 218
+        y: 0
+        width: 54
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9ce9bc97c11f4954b917d48b005a11f7
+      internalID: 1515779638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_44
+      rect:
+        serializedVersion: 2
+        x: 289
+        y: 0
+        width: 50
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 548b52faf03f6ef44ab3fdcc1a8b88a2
+      internalID: -1017677493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    nameFileIdTable:
+      zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_0: -1571908170
+      zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_1: 1053402174
+      zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_10: 581334423
+      zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_11: 979171017
+      zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_12: 1346412016
+      zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_13: 1022281124
+      zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_14: -425102739
+      zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_15: 1497767976
+      zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_16: 372689645
+      zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_17: 1730492265
+      zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_18: -1751493960
+      zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_19: -1163731072
+      zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_2: -194132799
+      zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_20: 1672595378
+      zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_21: -1102933095
+      zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_22: 601390425
+      zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_23: -1011329397
+      zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_24: -1347330265
+      zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_25: -1336748985
+      zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_26: 359445390
+      zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_27: -618254633
+      zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_28: 1764083048
+      zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_29: 86287034
+      zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_3: 2030882802
+      zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_30: -167192099
+      zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_31: 1061381838
+      zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_32: -1052642117
+      zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_33: 738237185
+      zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_34: 1679811707
+      zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_35: 1138794520
+      zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_36: -1871540021
+      zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_37: 914948917
+      zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_38: 1338933647
+      zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_39: 1030228073
+      zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_4: -1240492623
+      zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_40: 149608294
+      zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_41: -1133043342
+      zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_42: 1175136896
+      zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_43: 1515779638
+      zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_44: -1017677493
+      zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_5: 41451366
+      zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_6: -1668763618
+      zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_7: 1833016574
+      zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_8: -2080820484
+      zombiedance-ezgif.com-gif-to-sprite-converter-removebg-preview_9: 630702657
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 1
+    path: Assets/Scenes/Menu Incio.unity
+    guid: 0e4965f97fb5def4d8bfcfc976b7fadd
+  - enabled: 1
+    path: Assets/Scenes/Nivel1.unity
+    guid: 94b8bd1115824a3468906d2dbdc96c4d
+  - enabled: 1
+    path: Assets/Scenes/Historia 1.unity
+    guid: ebc41b525543be047b1dbc3847b449a1
+  - enabled: 1
+    path: Assets/Scenes/Nivel2.unity
+    guid: 0f15f07ad58c41f4ea515fe280d8525d
+  - enabled: 1
+    path: Assets/Scenes/Historia 2.unity
+    guid: bb665d8cc379e3a4497f187c45412660
+  - enabled: 1
+    path: Assets/Scenes/Nivel 3.unity
+    guid: 7bbda5b3374c69f4098f0268e70426bb
+  - enabled: 1
+    path: Assets/Scenes/Win.unity
+    guid: 3e1fa1df50458934aa433c9abdd6ff9b
+  - enabled: 1
+    path: Assets/Scenes/GameOver 1.unity
+    guid: d8c94528b01294d4984dda4da525c553
+  - enabled: 1
+    path: Assets/Scenes/Historia.unity
+    guid: 97de80c73459c1b408c751dc5359954c
+  - enabled: 1
+    path: Assets/Scenes/Historia 3.unity
+    guid: c5af3ed62f33a9e488392524c1e19b92
+  m_configObjects: {}
