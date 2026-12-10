@@ -21,11 +21,13 @@ public class FlechaIzq : MonoBehaviour
 
     void Update()
     {
-        speed = Mathf.Min(baseSpeed + speedIncreaseRate * Time.timeSinceLevelLoad, maxSpeed);
+        float mult = GameManager.Instance != null ? GameManager.Instance.speedMultiplier : 1f;
+        speed = Mathf.Min(baseSpeed + speedIncreaseRate * Time.timeSinceLevelLoad, maxSpeed) * mult;
         transform.position += transform.up * speed * Time.deltaTime;
         adentro = (contador == 2);
 
-        if (Input.GetKeyDown(KeyCode.LeftArrow) || Input.GetKeyDown(KeyCode.A))
+        KeyCode tecla = GameManager.Instance != null ? GameManager.Instance.teclaIzq : KeyCode.A;
+        if (Input.GetKeyDown(tecla))
         {
             if (adentro || contador == 1)
             {
@@ -34,6 +36,7 @@ public class FlechaIzq : MonoBehaviour
             }
         }
     }
+    
 
     public void OnTriggerEnter2D(Collider2D collision)
     {

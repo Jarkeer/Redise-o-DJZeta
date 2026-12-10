@@ -24,7 +24,8 @@ public class FlecchaEnemigo : MonoBehaviour
 
     void Update()
     {
-        speed = Mathf.Min(baseSpeed + speedIncreaseRate * Time.timeSinceLevelLoad, maxSpeed);
+        float mult = GameManager.Instance != null ? GameManager.Instance.speedMultiplier : 1f;
+        speed = Mathf.Min(baseSpeed + speedIncreaseRate * Time.timeSinceLevelLoad, maxSpeed) * mult;
         transform.Translate(direction.normalized * speed * Time.deltaTime);
         adentro = contador >= 1;
 
@@ -37,7 +38,7 @@ public class FlecchaEnemigo : MonoBehaviour
                 // Resta 1 a la barra de progreso
                 generador.barraProgreso.RestarProgreso(generador.infectados - 1);
             }
-            Debug.Log("FlecchaEnemigo: penalización directa a la barra");
+            Debug.Log("FlecchaEnemigo: penalizaciï¿½n directa a la barra");
             Destroy(gameObject);
         }
     }
@@ -55,7 +56,7 @@ public class FlecchaEnemigo : MonoBehaviour
             {
                 generador.barraProgreso.RestarProgreso(generador.infectados - 1);
             }
-            Debug.Log("FlecchaEnemigo: penalización por colisión con casilla enemigo");
+            Debug.Log("FlecchaEnemigo: penalizaciï¿½n por colisiï¿½n con casilla enemigo");
             Destroy(gameObject);
         }
     }

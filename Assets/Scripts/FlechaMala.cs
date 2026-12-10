@@ -12,7 +12,7 @@ public class FlechaMala : MonoBehaviour
     private bool adentro = false;
 
     public KeyCode teclaMala; // Asignar desde el generador (o Inspector)
-    public Vector2 direction = Vector2.up; // Dirección de movimiento configurable
+    public Vector2 direction = Vector2.up; // Direcciï¿½n de movimiento configurable
 
     private Player jugador;
     public Generadorr generador;
@@ -28,7 +28,8 @@ public class FlechaMala : MonoBehaviour
 
     void Update()
     {
-        speed = Mathf.Min(baseSpeed + speedIncreaseRate * Time.timeSinceLevelLoad, maxSpeed);
+        float mult = GameManager.Instance != null ? GameManager.Instance.speedMultiplier : 1f;
+        speed = Mathf.Min(baseSpeed + speedIncreaseRate * Time.timeSinceLevelLoad, maxSpeed) * mult;
         transform.Translate(direction.normalized * speed * Time.deltaTime);
 
         adentro = contador >= 1;
@@ -66,7 +67,7 @@ public class FlechaMala : MonoBehaviour
                     generador.barraProgreso.RestarProgreso(generador.infectados - 1);
                 }
             }
-            Debug.Log("FlechaMala: penalización por colisión con casilla enemiga");
+            Debug.Log("FlechaMala: penalizaciï¿½n por colisiï¿½n con casilla enemiga");
             Destroy(gameObject);
         }
     }

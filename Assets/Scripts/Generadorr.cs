@@ -54,6 +54,7 @@ public class Generadorr : MonoBehaviour
         for (int i = 0; i < bassHistory.Length; i++)
             bassHistory[i] = 0f;
         UpdateScoreText();
+        UpdateSpeedText();
     }
 
     public GameObject flechaMalaPrefab; // Prefab de la flecha mala
@@ -77,6 +78,8 @@ public class Generadorr : MonoBehaviour
 
     void Update()
     {
+        
+
         if (audioSource != null && !audioSource.isPlaying && !musicaPausadaPorMenu)
         {
             if (barraProgreso != null)
@@ -187,6 +190,7 @@ public class Generadorr : MonoBehaviour
         }
 
         UpdateScoreText();
+        UpdateSpeedText();
     }
 
     private void UpdateMultiplier()
@@ -195,6 +199,8 @@ public class Generadorr : MonoBehaviour
     }
 
     public TextMeshProUGUI comboText;
+    public TextMeshProUGUI speedText; // Opcional: texto en el HUD para mostrar la velocidad
+    public KeyCode teclaCambiarVelocidad = KeyCode.V; // Tecla para cambiar multiplicador
     private void UpdateScoreText()
     {
         if (scoreText != null)
@@ -202,5 +208,11 @@ public class Generadorr : MonoBehaviour
 
         if (comboText != null)
             comboText.text = $"Combo:(x{scoreMultiplier})";
+    }
+
+    private void UpdateSpeedText()
+    {
+        if (speedText != null && GameManager.Instance != null)
+            speedText.text = $"Vel: x{GameManager.Instance.speedMultiplier:0.##}";
     }
 }
