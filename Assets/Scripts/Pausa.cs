@@ -87,7 +87,7 @@ public class Pausa : MonoBehaviour
     private void ActualizarTextoVelocidad(float valor)
     {
         if (textoVelocidad != null)
-            textoVelocidad.text = $"Velocidad: x{valor:0.00}";
+            textoVelocidad.text = $"x{valor:0.00}";
     }
 
     public void Reanudar()
