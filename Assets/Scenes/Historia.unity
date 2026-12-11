@@ -38,7 +38,6 @@ RenderSettings:
   m_ReflectionIntensity: 1
   m_CustomReflection: {fileID: 0}
   m_Sun: {fileID: 0}
-  m_IndirectSpecularColor: {r: 0, g: 0, b: 0, a: 1}
   m_UseRadianceAmbientProbe: 0
 --- !u!157 &3
 LightmapSettings:
@@ -198,7 +197,7 @@ MonoBehaviour:
     serializedVersion: 2
     x: 67
     y: 71.03093
-    width: 94.329895
+    width: 93
     height: 40
   tint: {r: 1, g: 1, b: 1, a: 1}
   useCustomTint: 0
@@ -246,11 +245,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   version: 1
-  scrollPos: {x: 0.5040636, y: 5.2807555}
+  scrollPos: {x: -33, y: 1.9690704}
   variablesScrollPos: {x: 0, y: 0}
   variablesExpanded: 1
   blockViewHeight: 400
-  zoom: 0.97
+  zoom: 1
   scrollViewRect:
     serializedVersion: 2
     x: -343
@@ -304,7 +303,7 @@ MonoBehaviour:
   storyText: "\xA1Somos los mejores!... (aunque nadie nos ha escuchado)"
   description: 
   character: {fileID: 940352057}
-  portrait: {fileID: 21300000, guid: d67c91caca152574888760921256b646, type: 3}
+  portrait: {fileID: 21300000, guid: fa0613c3fce94034ca6f3846b2079f4c, type: 3}
   voiceOverClip: {fileID: 8300000, guid: 9295c2de3a859674ebe9d7952691c659, type: 3}
   showAlways: 1
   showCount: 1
@@ -331,7 +330,7 @@ MonoBehaviour:
   storyText: "\xA1Ese es mi hermano!, pero no te olvides de Beat"
   description: 
   character: {fileID: 744008004}
-  portrait: {fileID: 21300000, guid: 352d96ac52f3c9b4e882d0d7b0bb3114, type: 3}
+  portrait: {fileID: 21300000, guid: e453a3f40e4e825459f1c26a4beed974, type: 3}
   voiceOverClip: {fileID: 8300000, guid: c720801d9bee1e04ba5ff64a5c979c88, type: 3}
   showAlways: 1
   showCount: 1
@@ -358,7 +357,7 @@ MonoBehaviour:
   storyText: 'Hola, soy Zeta y formo parte de una dupla de dj '
   description: 
   character: {fileID: 940352057}
-  portrait: {fileID: 21300000, guid: d67c91caca152574888760921256b646, type: 3}
+  portrait: {fileID: 21300000, guid: fa0613c3fce94034ca6f3846b2079f4c, type: 3}
   voiceOverClip: {fileID: 8300000, guid: 9295c2de3a859674ebe9d7952691c659, type: 3}
   showAlways: 1
   showCount: 1
@@ -385,7 +384,7 @@ MonoBehaviour:
   storyText: "\xA1Entonces\u2026 que empiece la infecci\xF3n!"
   description: 
   character: {fileID: 940352057}
-  portrait: {fileID: 21300000, guid: d67c91caca152574888760921256b646, type: 3}
+  portrait: {fileID: 21300000, guid: fa0613c3fce94034ca6f3846b2079f4c, type: 3}
   voiceOverClip: {fileID: 8300000, guid: 9295c2de3a859674ebe9d7952691c659, type: 3}
   showAlways: 1
   showCount: 1
@@ -412,7 +411,7 @@ MonoBehaviour:
   storyText: Solo ritmo.
   description: 
   character: {fileID: 744008004}
-  portrait: {fileID: 21300000, guid: 352d96ac52f3c9b4e882d0d7b0bb3114, type: 3}
+  portrait: {fileID: 21300000, guid: e453a3f40e4e825459f1c26a4beed974, type: 3}
   voiceOverClip: {fileID: 8300000, guid: c720801d9bee1e04ba5ff64a5c979c88, type: 3}
   showAlways: 1
   showCount: 1
@@ -439,7 +438,7 @@ MonoBehaviour:
   storyText: "\xA1Porque nosotros ya no tenemos cura!"
   description: 
   character: {fileID: 940352057}
-  portrait: {fileID: 21300000, guid: d67c91caca152574888760921256b646, type: 3}
+  portrait: {fileID: 21300000, guid: fa0613c3fce94034ca6f3846b2079f4c, type: 3}
   voiceOverClip: {fileID: 8300000, guid: 9295c2de3a859674ebe9d7952691c659, type: 3}
   showAlways: 1
   showCount: 1
@@ -466,7 +465,7 @@ MonoBehaviour:
   storyText: "\xBFEst\xE1n listos para ser contagiados?"
   description: 
   character: {fileID: 744008004}
-  portrait: {fileID: 21300000, guid: 352d96ac52f3c9b4e882d0d7b0bb3114, type: 3}
+  portrait: {fileID: 21300000, guid: e453a3f40e4e825459f1c26a4beed974, type: 3}
   voiceOverClip: {fileID: 8300000, guid: c720801d9bee1e04ba5ff64a5c979c88, type: 3}
   showAlways: 1
   showCount: 1
@@ -493,7 +492,7 @@ MonoBehaviour:
   storyText: "\xA1Wooo! \xA1Mira esa multitud!"
   description: 
   character: {fileID: 940352057}
-  portrait: {fileID: 21300000, guid: d67c91caca152574888760921256b646, type: 3}
+  portrait: {fileID: 21300000, guid: fa0613c3fce94034ca6f3846b2079f4c, type: 3}
   voiceOverClip: {fileID: 8300000, guid: 9295c2de3a859674ebe9d7952691c659, type: 3}
   showAlways: 1
   showCount: 1
@@ -520,7 +519,7 @@ MonoBehaviour:
   storyText: "Ni una. Cada acierto\u2026 es otro cuerpo bailando con la piel colgando."
   description: 
   character: {fileID: 744008004}
-  portrait: {fileID: 21300000, guid: 352d96ac52f3c9b4e882d0d7b0bb3114, type: 3}
+  portrait: {fileID: 21300000, guid: e453a3f40e4e825459f1c26a4beed974, type: 3}
   voiceOverClip: {fileID: 8300000, guid: c720801d9bee1e04ba5ff64a5c979c88, type: 3}
   showAlways: 1
   showCount: 1
@@ -547,7 +546,7 @@ MonoBehaviour:
   storyText: "As\xED que ya sabes, Beat... ni una sola nota fuera de lugar."
   description: 
   character: {fileID: 940352057}
-  portrait: {fileID: 21300000, guid: d67c91caca152574888760921256b646, type: 3}
+  portrait: {fileID: 21300000, guid: fa0613c3fce94034ca6f3846b2079f4c, type: 3}
   voiceOverClip: {fileID: 8300000, guid: 9295c2de3a859674ebe9d7952691c659, type: 3}
   showAlways: 1
   showCount: 1
@@ -574,7 +573,7 @@ MonoBehaviour:
   storyText: "Y convertir a todos\u2026 en parte del beat."
   description: 
   character: {fileID: 744008004}
-  portrait: {fileID: 21300000, guid: 352d96ac52f3c9b4e882d0d7b0bb3114, type: 3}
+  portrait: {fileID: 21300000, guid: e453a3f40e4e825459f1c26a4beed974, type: 3}
   voiceOverClip: {fileID: 8300000, guid: c720801d9bee1e04ba5ff64a5c979c88, type: 3}
   showAlways: 1
   showCount: 1
@@ -602,7 +601,7 @@ MonoBehaviour:
     ritmo."
   description: 
   character: {fileID: 940352057}
-  portrait: {fileID: 21300000, guid: d67c91caca152574888760921256b646, type: 3}
+  portrait: {fileID: 21300000, guid: fa0613c3fce94034ca6f3846b2079f4c, type: 3}
   voiceOverClip: {fileID: 8300000, guid: 9295c2de3a859674ebe9d7952691c659, type: 3}
   showAlways: 1
   showCount: 1
@@ -629,7 +628,7 @@ MonoBehaviour:
   storyText: "Cuantos m\xE1s escuchen, m\xE1s se transforman."
   description: 
   character: {fileID: 744008004}
-  portrait: {fileID: 21300000, guid: 352d96ac52f3c9b4e882d0d7b0bb3114, type: 3}
+  portrait: {fileID: 21300000, guid: e453a3f40e4e825459f1c26a4beed974, type: 3}
   voiceOverClip: {fileID: 8300000, guid: c720801d9bee1e04ba5ff64a5c979c88, type: 3}
   showAlways: 1
   showCount: 1
@@ -656,7 +655,7 @@ MonoBehaviour:
   storyText: "\xA1JA! \xA1Somos la pandemia musical del fin del mundo!"
   description: 
   character: {fileID: 940352057}
-  portrait: {fileID: 21300000, guid: d67c91caca152574888760921256b646, type: 3}
+  portrait: {fileID: 21300000, guid: fa0613c3fce94034ca6f3846b2079f4c, type: 3}
   voiceOverClip: {fileID: 8300000, guid: 9295c2de3a859674ebe9d7952691c659, type: 3}
   showAlways: 1
   showCount: 1
@@ -683,7 +682,7 @@ MonoBehaviour:
   storyText: Se contagia.
   description: 
   character: {fileID: 744008004}
-  portrait: {fileID: 21300000, guid: 352d96ac52f3c9b4e882d0d7b0bb3114, type: 3}
+  portrait: {fileID: 21300000, guid: e453a3f40e4e825459f1c26a4beed974, type: 3}
   voiceOverClip: {fileID: 8300000, guid: c720801d9bee1e04ba5ff64a5c979c88, type: 3}
   showAlways: 1
   showCount: 1
@@ -710,7 +709,7 @@ MonoBehaviour:
   storyText: "Que nuestra m\xFAsica no solo suena\u2026"
   description: 
   character: {fileID: 940352057}
-  portrait: {fileID: 21300000, guid: d67c91caca152574888760921256b646, type: 3}
+  portrait: {fileID: 21300000, guid: fa0613c3fce94034ca6f3846b2079f4c, type: 3}
   voiceOverClip: {fileID: 8300000, guid: 9295c2de3a859674ebe9d7952691c659, type: 3}
   showAlways: 1
   showCount: 1
@@ -738,7 +737,7 @@ MonoBehaviour:
     Entonces entendimos\u2026"
   description: 
   character: {fileID: 744008004}
-  portrait: {fileID: 21300000, guid: 352d96ac52f3c9b4e882d0d7b0bb3114, type: 3}
+  portrait: {fileID: 21300000, guid: e453a3f40e4e825459f1c26a4beed974, type: 3}
   voiceOverClip: {fileID: 8300000, guid: c720801d9bee1e04ba5ff64a5c979c88, type: 3}
   showAlways: 1
   showCount: 1
@@ -766,7 +765,7 @@ MonoBehaviour:
     a mover la cadera como si tuviera fuego en los huesos podridos!"
   description: 
   character: {fileID: 940352057}
-  portrait: {fileID: 21300000, guid: d67c91caca152574888760921256b646, type: 3}
+  portrait: {fileID: 21300000, guid: fa0613c3fce94034ca6f3846b2079f4c, type: 3}
   voiceOverClip: {fileID: 8300000, guid: 9295c2de3a859674ebe9d7952691c659, type: 3}
   showAlways: 1
   showCount: 1
@@ -793,7 +792,7 @@ MonoBehaviour:
   storyText: Mientras ensayabamos una de las mucamas se convirtio al igual que nosotros...
   description: 
   character: {fileID: 744008004}
-  portrait: {fileID: 21300000, guid: 352d96ac52f3c9b4e882d0d7b0bb3114, type: 3}
+  portrait: {fileID: 21300000, guid: e453a3f40e4e825459f1c26a4beed974, type: 3}
   voiceOverClip: {fileID: 8300000, guid: c720801d9bee1e04ba5ff64a5c979c88, type: 3}
   showAlways: 1
   showCount: 1
@@ -820,7 +819,7 @@ MonoBehaviour:
   storyText: ...
   description: 
   character: {fileID: 940352057}
-  portrait: {fileID: 21300000, guid: d67c91caca152574888760921256b646, type: 3}
+  portrait: {fileID: 21300000, guid: fa0613c3fce94034ca6f3846b2079f4c, type: 3}
   voiceOverClip: {fileID: 0}
   showAlways: 1
   showCount: 1
@@ -847,7 +846,7 @@ MonoBehaviour:
   storyText: Seeee
   description: 
   character: {fileID: 744008004}
-  portrait: {fileID: 21300000, guid: 352d96ac52f3c9b4e882d0d7b0bb3114, type: 3}
+  portrait: {fileID: 21300000, guid: e453a3f40e4e825459f1c26a4beed974, type: 3}
   voiceOverClip: {fileID: 8300000, guid: c720801d9bee1e04ba5ff64a5c979c88, type: 3}
   showAlways: 1
   showCount: 1
@@ -871,11 +870,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   itemId: 7
   indentLevel: 0
-  storyText: "Pero es no es impedimento para salir al escenario y conquistar al p\xFAblico,
-    \xBFCierto, Beat?"
+  storyText: "Pero eso no es impedimento para salir al escenario y conquistar al
+    p\xFAblico, \xBFCierto, Beat?"
   description: 
   character: {fileID: 940352057}
-  portrait: {fileID: 21300000, guid: d67c91caca152574888760921256b646, type: 3}
+  portrait: {fileID: 21300000, guid: fa0613c3fce94034ca6f3846b2079f4c, type: 3}
   voiceOverClip: {fileID: 8300000, guid: 9295c2de3a859674ebe9d7952691c659, type: 3}
   showAlways: 1
   showCount: 1
@@ -902,7 +901,7 @@ MonoBehaviour:
   storyText: "Tuvimos un poco de fiebre y se nos cay\xF3 la piel..."
   description: 
   character: {fileID: 744008004}
-  portrait: {fileID: 21300000, guid: 352d96ac52f3c9b4e882d0d7b0bb3114, type: 3}
+  portrait: {fileID: 21300000, guid: e453a3f40e4e825459f1c26a4beed974, type: 3}
   voiceOverClip: {fileID: 8300000, guid: c720801d9bee1e04ba5ff64a5c979c88, type: 3}
   showAlways: 1
   showCount: 1
@@ -929,7 +928,7 @@ MonoBehaviour:
   storyText: "Si, pero hace unas horas un supuesto \"leproso\" nos mordi\xF3 a ambos..."
   description: 
   character: {fileID: 940352057}
-  portrait: {fileID: 21300000, guid: d67c91caca152574888760921256b646, type: 3}
+  portrait: {fileID: 21300000, guid: fa0613c3fce94034ca6f3846b2079f4c, type: 3}
   voiceOverClip: {fileID: 8300000, guid: 9295c2de3a859674ebe9d7952691c659, type: 3}
   showAlways: 1
   showCount: 1
@@ -957,7 +956,7 @@ MonoBehaviour:
     eso que estamos aqui esta noche"
   description: 
   character: {fileID: 744008004}
-  portrait: {fileID: 21300000, guid: 352d96ac52f3c9b4e882d0d7b0bb3114, type: 3}
+  portrait: {fileID: 21300000, guid: e453a3f40e4e825459f1c26a4beed974, type: 3}
   voiceOverClip: {fileID: 8300000, guid: c720801d9bee1e04ba5ff64a5c979c88, type: 3}
   showAlways: 1
   showCount: 1
@@ -967,6 +966,134 @@ MonoBehaviour:
   stopVoiceover: 1
   waitForVO: 0
   setSayDialog: {fileID: 0}
+--- !u!1 &259957672
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 259957674}
+  - component: {fileID: 259957673}
+  m_Layer: 0
+  m_Name: AudioHistoria
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!82 &259957673
+AudioSource:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 259957672}
+  m_Enabled: 1
+  serializedVersion: 4
+  OutputAudioMixerGroup: {fileID: 24300002, guid: 7484e4c78009f4e46b4230358f20076b, type: 2}
+  m_audioClip: {fileID: 8300000, guid: 63c8577240518bd43a906a6d7ce92e17, type: 3}
+  m_PlayOnAwake: 1
+  m_Volume: 0.25
+  m_Pitch: 1
+  Loop: 0
+  Mute: 0
+  Spatialize: 0
+  SpatializePostEffects: 0
+  Priority: 128
+  DopplerLevel: 1
+  MinDistance: 1
+  MaxDistance: 500
+  Pan2D: 0
+  rolloffMode: 0
+  BypassEffects: 0
+  BypassListenerEffects: 0
+  BypassReverbZones: 0
+  rolloffCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    - serializedVersion: 3
+      time: 1
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  panLevelCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  spreadCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  reverbZoneMixCustomCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0.33333334
+      outWeight: 0.33333334
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+--- !u!4 &259957674
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 259957672}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0.15130946, y: 1.2392386, z: -1.0350512}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &382431689
 GameObject:
   m_ObjectHideFlags: 0
@@ -1184,7 +1311,7 @@ MonoBehaviour:
   nameColor: {r: 0.36781454, g: 0.008677464, b: 0.3679245, a: 1}
   soundEffect: {fileID: 8300000, guid: c720801d9bee1e04ba5ff64a5c979c88, type: 3}
   portraits:
-  - {fileID: 21300000, guid: 352d96ac52f3c9b4e882d0d7b0bb3114, type: 3}
+  - {fileID: 21300000, guid: e453a3f40e4e825459f1c26a4beed974, type: 3}
   portraitsFace: 0
   setSayDialog: {fileID: 0}
   description: 
@@ -1236,7 +1363,7 @@ MonoBehaviour:
   nameColor: {r: 0.078497685, g: 0.33962262, b: 0.091657765, a: 1}
   soundEffect: {fileID: 8300000, guid: 9295c2de3a859674ebe9d7952691c659, type: 3}
   portraits:
-  - {fileID: 21300000, guid: d67c91caca152574888760921256b646, type: 3}
+  - {fileID: 21300000, guid: fa0613c3fce94034ca6f3846b2079f4c, type: 3}
   portraitsFace: 0
   setSayDialog: {fileID: 0}
   description: 
@@ -1524,6 +1651,110 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1619443987}
   m_CullTransparentMesh: 1
+--- !u!1 &1828077979
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1828077981}
+  - component: {fileID: 1828077980}
+  m_Layer: 0
+  m_Name: Zeta (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1828077980
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1828077979}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 25fb867d2049d41f597aefdd6b19f598, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  nameText: Zeta
+  nameColor: {r: 0.078497685, g: 0.33962262, b: 0.091657765, a: 1}
+  soundEffect: {fileID: 8300000, guid: 9295c2de3a859674ebe9d7952691c659, type: 3}
+  portraits:
+  - {fileID: 21300000, guid: fa0613c3fce94034ca6f3846b2079f4c, type: 3}
+  portraitsFace: 0
+  setSayDialog: {fileID: 0}
+  description: 
+--- !u!4 &1828077981
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1828077979}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &1861113208
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1861113210}
+  - component: {fileID: 1861113209}
+  m_Layer: 0
+  m_Name: Beat (1)
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1861113209
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1861113208}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 25fb867d2049d41f597aefdd6b19f598, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  nameText: Beat
+  nameColor: {r: 0.36781454, g: 0.008677464, b: 0.3679245, a: 1}
+  soundEffect: {fileID: 8300000, guid: c720801d9bee1e04ba5ff64a5c979c88, type: 3}
+  portraits:
+  - {fileID: 21300000, guid: e453a3f40e4e825459f1c26a4beed974, type: 3}
+  portraitsFace: 0
+  setSayDialog: {fileID: 0}
+  description: 
+--- !u!4 &1861113210
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1861113208}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2040013073
 GameObject:
   m_ObjectHideFlags: 0
@@ -1709,7 +1940,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: aeba9d68db5e2b74d8ac827a8a15a895, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 9607176ce519b8942bdc6bd60e8cace0, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1739,3 +1970,6 @@ SceneRoots:
   - {fileID: 58437085}
   - {fileID: 940352058}
   - {fileID: 744008005}
+  - {fileID: 259957674}
+  - {fileID: 1828077981}
+  - {fileID: 1861113210}
