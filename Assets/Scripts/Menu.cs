@@ -39,6 +39,7 @@ public class Menu : MonoBehaviour
         SceneManager.LoadScene(8);
     }
 
+
     public void Salir()
     {
         Application.Quit();
